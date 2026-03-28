@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-prompt-builder"
 description = "Compose prompts from multiple toggleable text slots. Combine enabled entries or select one. Dynamic slot visibility with up to 10 text slots in a single node."
-version = "1.0.0"
+version = "1.0.1"
 license = {file = "LICENSE"}
 requires-python = ">=3.9"
 keywords = [
