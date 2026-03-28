@@ -20,3 +20,4 @@ Repository = "https://github.com/kymeraj/comfyui-prompt-builder"
 [tool.comfy]
 PublisherId = "kymeraj"
 DisplayName = "Prompt Builder"
+Icon = "https://raw.githubusercontent.com/kymeraj/comfyui-prompt-builder/main/icon.png"
